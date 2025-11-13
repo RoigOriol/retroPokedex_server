@@ -1,0 +1,39 @@
+{
+  "chats": [
+    {
+      "pokemonId": 531,
+      "content": "xczczxc",
+      "id": 8
+    },
+    {
+      "pokemonId": 938,
+      "content": "hola",
+      "id": 10
+    },
+    {
+      "pokemonId": 4,
+      "content": "hola compis",
+      "id": 11
+    },
+    {
+      "pokemonId": 149,
+      "content": "hola",
+      "id": 12
+    },
+    {
+      "pokemonId": 884,
+      "content": "hola",
+      "id": 13
+    },
+    {
+      "pokemonId": 6,
+      "content": "werqwerqwr",
+      "id": 15
+    },
+    {
+      "pokemonId": 1,
+      "content": "Hola!!!",
+      "id": 16
+    }
+  ]
+}
